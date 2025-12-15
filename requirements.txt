@@ -1,0 +1,8 @@
+PySide6
+python-dotenv
+openai
+Pillow
+transformers
+torch
+accelerate
+safetensors

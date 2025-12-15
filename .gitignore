@@ -1,0 +1,8 @@
+.env
+.venv/
+.venv39/
+dist/
+build/
+output_dataset.json
+dataset_meta.json
+data/
